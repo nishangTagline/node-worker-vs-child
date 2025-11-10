@@ -1,0 +1,22 @@
+{
+  "name": "node-concurrency-playground",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "worker:basic": "node worker-threads/example-basic.js",
+    "worker:cpu": "node worker-threads/example-cpu-intensive.js",
+    "worker:comm": "node worker-threads/example-communication.js",
+    "worker:express": "node worker-threads/express-server.js",
+    "child:basic": "node child-process/example-basic.js",
+    "child:exec-spawn": "node child-process/example-exec-spawn.js",
+    "child:microservice": "node child-process/example-microservice.js",
+    "child:express": "node child-process/express-server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "A playground for demonstrating Node.js concurrency patterns with worker threads and child processes"
+}
